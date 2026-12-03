@@ -1,4 +1,4 @@
-# WorkOrbit 2.0
+# WorkOrbit
 A recruitment portal with applicant and recruiter workflows. React/Vite, Express, MySQL and Prisma. This is a local portfolio application.
 
 ## Windows setup
